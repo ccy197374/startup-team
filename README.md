@@ -1,4 +1,4 @@
-# ccy
+# startup-team
 
 팀별 작업 공간입니다.
 
